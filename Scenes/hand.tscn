@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://4kem1seol80c"]
+
+[ext_resource type="PackedScene" uid="uid://b8qchlksg6pfk" path="res://assets/models/hand.fbx" id="1_u4p2i"]
+
+[node name="hand" unique_id=1923720976 instance=ExtResource("1_u4p2i")]
+
+[node name="Light" parent="." index="1" unique_id=576007144]
+visible = false

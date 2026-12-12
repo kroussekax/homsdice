@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cc3s6ytluhjnk"]
+
+[ext_resource type="PackedScene" uid="uid://ljk7q3l8gs57" path="res://assets/models/eye.fbx" id="1_2dc3a"]
+
+[node name="eye" unique_id=1555554335 instance=ExtResource("1_2dc3a")]
+
+[node name="Light" parent="." index="3" unique_id=960128150]
+visible = false
