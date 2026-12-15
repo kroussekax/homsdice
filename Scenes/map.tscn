@@ -1,17 +1,6 @@
 [gd_scene format=3 uid="uid://dsuxo2e0yo6oq"]
 
-[ext_resource type="Texture2D" uid="uid://cm6hvv3vivpxp" path="res://assets/images/templategrid_albedo.png" id="1_ci6au"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yp4wr"]
-albedo_texture = ExtResource("1_ci6au")
-
-[sub_resource type="QuadMesh" id="QuadMesh_pk6kw"]
-material = SubResource("StandardMaterial3D_yp4wr")
-size = Vector2(40, 40)
-orientation = 1
-
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_go701"]
-points = PackedVector3Array(20.309507, 0.31733605, 20.309507, -20.309507, -0.31733605, -20.309507, -20.309507, 0.31733605, -20.309507, 20.309507, -0.31733605, -20.309507, -20.309507, -0.31733605, 20.309507, -20.309507, 0.31733605, 20.309507, 20.309507, 0.31733605, -20.309507, 20.309507, -0.31733605, 20.309507)
+[ext_resource type="PackedScene" uid="uid://bb83lsnswcty5" path="res://Scenes/unity_2_skfb.tscn" id="1_ci6au"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5bivb"]
 
@@ -24,26 +13,11 @@ sky = SubResource("Sky_pk6kw")
 
 [node name="Map" type="Node3D" unique_id=910657908]
 
-[node name="Ground" type="MeshInstance3D" parent="." unique_id=1446062844]
-mesh = SubResource("QuadMesh_pk6kw")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground" unique_id=2138530515]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/StaticBody3D" unique_id=1497812670]
-shape = SubResource("ConvexPolygonShape3D_go701")
-
-[node name="Ground" type="MeshInstance3D" parent="Ground" unique_id=1519569592]
-transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 19.895884, -9.984805, -0.054481506)
-mesh = SubResource("QuadMesh_pk6kw")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground/Ground" unique_id=1373172508]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/Ground/StaticBody3D" unique_id=492695395]
-shape = SubResource("ConvexPolygonShape3D_go701")
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=427872222]
 environment = SubResource("Environment_l8a0n")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1699538247]
 transform = Transform3D(-0.4559886, -0.852669, 0.25500992, -0.74419785, 0.5224516, 0.41618988, -0.48810253, -9.787207e-10, -0.87278634, 13.4218235, 13.126184, -12.9503355)
 shadow_enabled = true
+
+[node name="Unity2Skfb2" parent="." unique_id=414093861 instance=ExtResource("1_ci6au")]

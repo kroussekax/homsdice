@@ -259,7 +259,7 @@ anim_player = NodePath("AnimationPlayer")
 transform = Transform3D(0.21118325, -0.07106733, 0.12400024, -0.08343026, -0.24093224, 0.004005366, -0.116043136, 0.043887217, 0.22278441, -0.87, 0, 0.55)
 
 [node name="eye" parent="Camera3D/Weapons/left" unique_id=1555554335 instance=ExtResource("3_6t5aa")]
-transform = Transform3D(-0.015475223, -0.0105048185, 0.15386732, 0.008096066, -0.15448211, -0.009732526, -0.15401287, -0.0070652086, -0.01597221, -1.127, 0.28999996, -0.055999994)
+transform = Transform3D(-0.015475223, -0.0105048185, 0.15386733, 0.008096066, -0.15448211, -0.009732527, -0.15401287, -0.0070652086, -0.015972212, -1.127, 0.28999996, -0.055999994)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Camera3D/Weapons/left" unique_id=331626196]
 libraries/ = SubResource("AnimationLibrary_f1ek2")
@@ -275,14 +275,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, 0, 0)
 transform = Transform3D(0.18264139, -0.075382374, -0.071519926, 0.054762125, 0.24349724, -0.029308973, 0.060359206, 0.0071822377, 0.24300388, 0.175, -0.205, 0.681)
 
 [node name="Marker3D" type="Marker3D" parent="Camera3D/Weapons/right" unique_id=865322753 node_paths=PackedStringArray("audio_player")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.321898, -0.10788274, -0.026857793)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3471407, -0.10788274, 0.11512941)
 script = ExtResource("5_x3wgy")
 projectile_scene = ExtResource("6_3smsa")
-audio_player = NodePath("../AudioStreamPlayer3D")
+audio_player = NodePath("AudioStreamPlayer3D")
 fingerblood = ExtResource("7_3smsa")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Camera3D/Weapons/right" unique_id=1549404794]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32323703, -0.08122796, 0)
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Camera3D/Weapons/right/Marker3D" unique_id=1549404794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0013390183, 0.02665478, 0.026857793)
 volume_db = -19.37
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1913004733]
