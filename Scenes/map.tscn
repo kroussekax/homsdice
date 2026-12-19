@@ -10,6 +10,8 @@ sky_material = SubResource("ProceduralSkyMaterial_5bivb")
 [sub_resource type="Environment" id="Environment_l8a0n"]
 background_mode = 2
 sky = SubResource("Sky_pk6kw")
+fog_enabled = true
+fog_light_color = Color(0.136, 0.1452, 0.16, 1)
 
 [node name="Map" type="Node3D" unique_id=910657908]
 
@@ -18,6 +20,9 @@ environment = SubResource("Environment_l8a0n")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1699538247]
 transform = Transform3D(-0.4559886, -0.852669, 0.25500992, -0.74419785, 0.5224516, 0.41618988, -0.48810253, -9.787207e-10, -0.87278634, 13.4218235, 13.126184, -12.9503355)
+light_color = Color(0.41960785, 0, 0, 1)
+light_bake_mode = 1
 shadow_enabled = true
+directional_shadow_mode = 1
 
-[node name="Unity2Skfb2" parent="." unique_id=414093861 instance=ExtResource("1_ci6au")]
+[node name="Unity2Skfb" parent="." unique_id=414093861 instance=ExtResource("1_ci6au")]
