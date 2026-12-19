@@ -1,0 +1,251 @@
+[gd_scene format=3 uid="uid://cdn10yw06dbsq"]
+
+[ext_resource type="Script" uid="uid://bnqy60reuamsx" path="res://Scenes/left.gd" id="1_mxyyy"]
+[ext_resource type="PackedScene" uid="uid://4kem1seol80c" path="res://Scenes/hand.tscn" id="2_8iotf"]
+[ext_resource type="PackedScene" uid="uid://cc3s6ytluhjnk" path="res://Scenes/eye.tscn" id="3_mq7uw"]
+[ext_resource type="Script" uid="uid://dg1g0tmxnt2rs" path="res://Scenes/marker_3d.gd" id="4_lucxl"]
+[ext_resource type="PackedScene" uid="uid://cybk2pcu6ic5e" path="res://Scenes/Projectile.tscn" id="5_elqyc"]
+[ext_resource type="AudioStream" uid="uid://dxyt3i0njwpmi" path="res://assets/audio/fingerblood.mp3" id="6_lko03"]
+
+[sub_resource type="Animation" id="Animation_3smsa"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("eye:rotation:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-0.06283185, -0.15, 0, 0.15, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("eye:rotation:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-1.4673617, -0.15, 0, 0.15, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("eye:rotation:z")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-0.052359886, -0.15, 0, 0.15, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera3D:position:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-1.0092647, -0.23333333, 0, 0.23333333, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Camera3D:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.4747641, -0.23333333, 0, 0.23333333, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Camera3D:position:z")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.6298011, -0.23333333, 0, 0.23333333, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("../../../MeshInstance3D:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "bezier"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Camera3D:fov")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(90, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_8erm5"]
+resource_name = "eyelock"
+length = 0.8011294
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("eye:rotation:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(-0.062831864, -0.25, 0, 0.25, 0, -0.06283185, -0.050000004, -2.483527e-09, 0, 0),
+"times": PackedFloat32Array(0, 0.3)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("eye:rotation:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(2.195624, -0.25, 0, 0.25, 0, -1.4673617, -0.050000004, 0.61049765, 0, 0),
+"times": PackedFloat32Array(0, 0.3)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("eye:rotation:z")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(-0.05235988, -0.25, 0, 0.25, 0, -0.052359886, -0.050000004, 1.2417635e-09, 0, 0),
+"times": PackedFloat32Array(0, 0.3)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera3D:position:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0),
+"points": PackedFloat32Array(-0.33575603, -0.23333333, 0, 0.23333333, 0, -1.0092647, -0.027777776, 0.112251446, 0, 0, -1.112, -0.016666666, 0.017122548, 0, 0),
+"times": PackedFloat32Array(0.3, 0.56666666, 0.8)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Camera3D:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0),
+"points": PackedFloat32Array(0.4747641, -0.23333333, 0, 0.23333333, 0, 0.4747641, -0.027777776, 0, 0, 0, 0.475, -0.016666666, -3.9314233e-05, 0, 0),
+"times": PackedFloat32Array(0.3, 0.56666666, 0.8)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Camera3D:position:z")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0),
+"points": PackedFloat32Array(0.8802793, -0.23333333, 0, 0.23333333, 0, 0.6298011, -0.027777776, 0.04174637, 0, 0, -0.179, -0.016666666, 0.13480018, 0, 0),
+"times": PackedFloat32Array(0.3, 0.56666666, 0.8)
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("eye:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.71224505, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("../../../MeshInstance3D:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.44377404, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/8/type = "bezier"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Camera3D:fov")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0),
+"points": PackedFloat32Array(90, -0.25, 0, 0.25, 0, 90, -0.13333334, 0, 0, 0, 40, -0.03333333, 8.333333, 0, 0),
+"times": PackedFloat32Array(0, 0.8, 0.80081195)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_f1ek2"]
+_data = {
+&"RESET": SubResource("Animation_3smsa"),
+&"eyelock": SubResource("Animation_8erm5")
+}
+
+[node name="Hands" type="Node3D" unique_id=1933721460]
+
+[node name="left" type="Node3D" parent="." unique_id=1280250104 node_paths=PackedStringArray("eyeball", "eyecam", "anim_player")]
+transform = Transform3D(0.97437006, 0, -0.22495106, 0, 1, 0, 0.22495106, 0, 0.97437006, -0.04, -0.165, 0.225)
+script = ExtResource("1_mxyyy")
+eyeball = NodePath("eye")
+eyecam = NodePath("Camera3D")
+anim_player = NodePath("AnimationPlayer")
+
+[node name="hand" parent="left" unique_id=1923720976 instance=ExtResource("2_8iotf")]
+transform = Transform3D(0.21118325, -0.07106733, 0.12400024, -0.08343026, -0.24093224, 0.004005366, -0.116043136, 0.043887217, 0.22278441, -0.87, 0, 0.55)
+
+[node name="eye" parent="left" unique_id=1555554335 instance=ExtResource("3_mq7uw")]
+transform = Transform3D(-0.015475223, -0.0105048185, 0.15386733, 0.008096066, -0.15448211, -0.009732528, -0.15401287, -0.0070652086, -0.015972214, -1.127, 0.28999996, -0.055999994)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="left" unique_id=1774170155]
+libraries/ = SubResource("AnimationLibrary_f1ek2")
+
+[node name="Camera3D" type="Camera3D" parent="left" unique_id=205348466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0092647, 0.4747641, 0.6298011)
+fov = 90.0
+
+[node name="right" type="Node3D" parent="." unique_id=1441120622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, 0, 0)
+
+[node name="hand" parent="right" unique_id=131266251 instance=ExtResource("2_8iotf")]
+transform = Transform3D(0.18264139, -0.075382374, -0.071519926, 0.054762125, 0.24349724, -0.029308973, 0.060359206, 0.0071822377, 0.24300388, 0.175, -0.205, 0.681)
+
+[node name="Marker3D" type="Marker3D" parent="right" unique_id=2045501447 node_paths=PackedStringArray("audio_player", "biggybog")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3471407, -0.10788274, 0.11512941)
+script = ExtResource("4_lucxl")
+projectile_scene = ExtResource("5_elqyc")
+audio_player = NodePath("AudioStreamPlayer3D")
+fingerblood = ExtResource("6_lko03")
+biggybog = NodePath("../..")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="right/Marker3D" unique_id=1678714638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0013390183, 0.02665478, 0.026857793)
+volume_db = -19.37

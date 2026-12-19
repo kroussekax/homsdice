@@ -11,6 +11,8 @@ extends Marker3D
 @export var audio_player: AudioStreamPlayer3D
 @export var fingerblood: AudioStream
 
+@export var biggybog: Node3D
+
 var _cooldown := 0.0
 
 
@@ -22,19 +24,20 @@ func _process(delta: float) -> void:
 
 
 func shoot() -> void:
-	for i in bullets_per_shot:
-		var p: Projectile = projectile_scene.instantiate()
-		get_tree().current_scene.add_child(p)
-		p.global_transform = global_transform
+	if biggybog.visible:
+		for i in bullets_per_shot:
+			var p: Projectile = projectile_scene.instantiate()
+			get_tree().current_scene.add_child(p)
+			p.global_transform = global_transform
 
-		audio_player.stream = fingerblood
-		audio_player.play()
+			audio_player.stream = fingerblood
+			audio_player.play()
 
-		# Rotate the forward direction randomly inside a cone
-		var dir := -global_transform.basis.z
-		var spread := deg_to_rad(spread_degrees)
-		dir = dir.rotated(global_transform.basis.x, randf_range(-spread, spread))
-		dir = dir.rotated(global_transform.basis.y, randf_range(-spread, spread))
+			# Rotate the forward direction randomly inside a cone
+			var dir := -global_transform.basis.z
+			var spread := deg_to_rad(spread_degrees)
+			dir = dir.rotated(global_transform.basis.x, randf_range(-spread, spread))
+			dir = dir.rotated(global_transform.basis.y, randf_range(-spread, spread))
 
-		p.direction = dir.normalized()
-		p.shooter = owner_body
+			p.direction = dir.normalized()
+			p.shooter = owner_body

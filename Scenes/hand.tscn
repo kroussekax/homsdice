@@ -4,5 +4,6 @@
 
 [node name="hand" unique_id=1923720976 instance=ExtResource("1_u4p2i")]
 
-[node name="Light" parent="." index="1" unique_id=576007144]
+[node name="Light" parent="." index="1" unique_id=1329926095]
 visible = false
+shadow_enabled = false

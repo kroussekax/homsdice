@@ -1,6 +1,8 @@
 extends CharacterBody3D
 
 @export var camera_node: Camera3D
+@export var out_hand_node: Node3D
+@export var in_hand_node: Node3D
 
 @export var normal_speed = 5.0
 @export var run_speed = 8.0
@@ -9,7 +11,7 @@ extends CharacterBody3D
 @export var gravity = 9.8
 
 @export var mouse_sensitivity = 0.002
-@export var camera_pitch_limit = 1.2
+@export var camera_pitch_limit = 0.8
 
 @export_group("headbob")
 @export var headbob_freq: float = 2.0
@@ -17,6 +19,7 @@ extends CharacterBody3D
 var headbob_time: float = 0.0
 
 var camera_start_position: Vector3
+var in_hand_start_position: Vector3
 
 # USER
 
@@ -38,10 +41,24 @@ func _unhandled_input(event: InputEvent) -> void:
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	camera_start_position = camera_node.position
+	in_hand_start_position = in_hand_node.position
 	pass
 
+func _process(delta: float) -> void:
+	headbob_time += delta * velocity.length() * float(is_on_floor())
+	camera_node.position = camera_start_position + headbob(headbob_time)
+
+	if in_hand_node.visible:
+		in_hand_node.position = in_hand_start_position + headbob(headbob_time)
+
+	if Input.is_action_just_pressed("lock_cam"):
+		out_hand_node.visible = !out_hand_node.visible
+		in_hand_node.visible = !in_hand_node.visible
+
+	pass
 
 func _physics_process(delta: float) -> void:
+
 	if !is_on_floor():
 		velocity.y -= gravity * delta
 
@@ -64,8 +81,5 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 
-
-	headbob_time += delta * velocity.length() * float(is_on_floor())
-	camera_node.position = camera_start_position + headbob(headbob_time)
 
 	pass
