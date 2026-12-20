@@ -1,0 +1,72 @@
+[gd_scene format=4 uid="uid://8caq7oxpfvmj"]
+
+[ext_resource type="Texture2D" uid="uid://db2xsj7dl0x7w" path="res://assets/models/mod/source/11524_Dungeon_DefaultMaterial_AlbedoTransparency.jpg" id="1_aq6fx"]
+[ext_resource type="Texture2D" uid="uid://d2ssoc1hwfb62" path="res://assets/models/mod/source/1901152_Dungeon_DefaultMaterial_MetallicSmoothness.png" id="2_uxjai"]
+[ext_resource type="Texture2D" uid="uid://bym2jr3xlqcsb" path="res://assets/models/mod/source/1901148_Dungeon_DefaultMaterial_Normal.png" id="3_r61r1"]
+[ext_resource type="Script" uid="uid://dtvaa0ltm645r" path="res://Scripts/portaltotheunderground.gd" id="4_r61r1"]
+[ext_resource type="Script" uid="uid://bojy03l3dicd1" path="res://Scripts/area_3d.gd" id="5_r61r1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6hdxe"]
+resource_name = "Sunken Kingdom"
+albedo_texture = ExtResource("1_aq6fx")
+metallic_texture = ExtResource("2_uxjai")
+metallic_texture_channel = 2
+roughness = 0.5
+roughness_texture = ExtResource("2_uxjai")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_r61r1")
+texture_filter = 1
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2ysdd"]
+_surfaces = [{
+"aabb": AABB(-0.01499999, -0.01499999, -0.0012621261, 0.02999998, 0.02999998, 0.0025242523),
+"format": 34896613377,
+"index_count": 108,
+"index_data": PackedByteArray("AAABAAIAAwABAAAAAgAEAAAABQABAAMABAAGAAUABgABAAUABwAGAAQABwAEAAIABgAIAAEABwAJAAYACQAIAAYAAgAKAAcACgAJAAcAAQALAAIACwAKAAIACAALAAEADAAJAAoADQAJAAwADQAIAAkADAAKAA4ADgAKAAsADwAIAA0ACwAPAA4ACAAPAAsAEAARABIAEwARABAAEAASABQAEwAVABEAFAASABYAFwAVABMAFAAWABcAFwAWABUAGAAZABoAGwAZABgAHAAdAB4AHwAdABwA"),
+"name": "Sunken Kingdom",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("////////AAAAAP//AAAAAP////8AAAAAAAD/////AAD//wAA//8AAAAAAAD//wAAAAAAAAAAAAD//wAAAAAAAIoddOIAAAAAih2KHQAAAAB04oodAAAAAHTidOIAAAAAdOKKHf//AACKHYod//8AAHTidOL//wAAih104v//AAAAAAAA/v8AAIoddOL+/wAAih2KHf7/AAAAAP///v8AAP//AAD+/wAAdOJ04v7/AAB04ood/v8AAP/////+/wAAdOJ04oTPAACKHYodhM8AAIoddOKEzwAAdOKKHYTPAAB04nTiZigAAIodih1mKAAAdOKKHWYoAACKHXTiZigAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_uf2le"]
+resource_name = "Unity2Skfb_Cube_170"
+_surfaces = [{
+"aabb": AABB(-0.01499999, -0.01499999, -0.0012621261, 0.02999998, 0.02999998, 0.0025242523),
+"attribute_data": PackedByteArray("qPWt/7x2/wB86rDJeOvSCnzqrf+8dtIKqPWwyXjr/wCo9bDJvHX/AHzqrf8AAdIKqPWt//8A/wB86rDJvHXSCnzqrf+8ddILqPWwyf8ApRV86rDJAAHSC6j1rf+8daUVfOqwyXjrpRWo9a3/vHbSC6j1sMl469ILfOqt/7x2pRV86q3/eOulFoz1MdA0hB0kfOqwybx2pRaM9WT5/90dJHzqrf+8dmGLjPUx0P/d6H186rDJeOthi4z1ZPk0hOh9fOqt/3jrYYuM9THQ/90dJHzqsMl466UWjPVk+f/d6H186q3/vHalFoz1MdA0hOh9fOqwybx2YYuM9WT5NIQdJKj1rf//ACznfOqwycpa/vB86q3//wD+8Kj1sMnKWiznqPVk+bx2YYx86jHQh9AzlnzqZPm8djOWqPUx0IfQYYyo9a3//wD+8XzqsMnKWtH7fOqt//8A0fuo9bDJylr+8aj1rf+H0AahfOqwybx2M5d86q3/h9Azl6j1sMm8dgahfOqt//8ApRaM9THQQ2gdJIz1ZPl4Dh0kfOqwybx1pRZ86q3/vHVhi4z1MdB4Duh9jPVk+UNo6H186rDJ/wBhi3zqrf//AGGLjPUx0HgOHSSM9WT5eA7ofXzqsMn/AKUWfOqt/7x1pRaM9THQQ2jofYz1ZPlDaB0kfOqwybx1YYtFeVR6h9DR+8Wi1FC8dgaixaJUeofQBqJFedRQvHbR+0V5VHoAASzmxaLUUMpaYYxFedRQylos5sWiVHr/AGGM"),
+"format": 34896613431,
+"index_count": 108,
+"index_data": PackedByteArray("AAABAAIAAwABAAAABAAFAAYABwAFAAQACAAJAAoACwAJAAgADAANAA4ADwANAAwAEAARABIAEwARABAAFAAVABYAFwAVABQAGAAZABoAGwAZABgAHAAdAB4AHwAdABwAIAAhACIAIwAhACAAJAAlACYAJwAlACQAKAApACoAKwApACgALAAtAC4ALwAtACwAMAAxADIAMwAxADAANAA1ADYANwA1ADQAOAA5ADoAOwA5ADgAPAA9AD4APwA9ADwAQABBAEIAQwBBAEAARABFAEYARwBFAEQA"),
+"material": SubResource("StandardMaterial3D_6hdxe"),
+"name": "Sunken Kingdom",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 72,
+"vertex_data": PackedByteArray("////////VNUAAP//AABU1f////8AAFTVAAD/////VNUAAAAA////vwAA//8AAP+/AAD//////78AAAAAAAD/v///AAD//1TVAAAAAAAAVNUAAAAA//9U1f//AAAAAFTV/////wAA/////wAA//////////////////8AAAAA//8AAAAAAAD//4oddOIAAP//AAD//wAA//+KHYodAAD///////8AAP//dOKKHQAA/////wAAAAD//3TidOIAAP////8AAAAA//+KHYodAAD//wAAAAAAAP//dOKKHQAA//8AAP//AAD//3TidOIAAP///////wAA//+KHXTiAAD//3TidOL///+/dOKKHQAA/7904nTiAAD/v3Tiih3///+/dOKKHf//VNWKHYodAABU1XTiih0AAFTVih2KHf//VNWKHYod/////4oddOIAAP//ih2KHQAA//+KHXTi/////3TidOIAAFTVih104v//VNV04nTi//9U1YoddOIAAFTVAAAAAP7/t3+KHXTi/v9dfoodih3+/09/AAD///7/On7//////v9HAHTiih3+/6IBdOJ04v7/rwD//wAA/v/EAf//AAD+/0dAih2KHf7/XT504ood/v+vQAAAAAD+/zs+AAD///7/tz904nTi/v+hQYoddOL+/08///////7/xEF04nTihM8AAIodih2EzwAAih104oTPAAB04oodhM8AAHTidOJmKP//ih2KHWYo//904oodZij//4oddOJmKP//qqqqqqqqqqqqqqqqqqqqqv9/////f////3////9///9UVVRVVFVUVVRVVFVUVVRV/7//f/+//3//v/9//7//f47/jn96/YOCRv23gu3+7X5wgI7/e316/Ud9Rv0Rge3+N8DGv7a+R8GbvmLBicB1vzhAN8BHwUhBYsFjQYlAicD/f////3////9/////f///qqqqqqqqqqqqqqqqqqqqqv+//3//v/9//7//f/+//39UVVRVVFVUVVRVVFVUVVRV/3//f///////f/9/////////////f/9///////9//3///////////////////////3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_2ysdd")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l8a0n"]
+
+[node name="Portal" type="MeshInstance3D" unique_id=1878472751]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, -100, 0, 100, -1.1920931e-05, 0, 0, 0)
+mesh = SubResource("ArrayMesh_uf2le")
+script = ExtResource("4_r61r1")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=798639212]
+script = ExtResource("5_r61r1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1936828292]
+transform = Transform3D(0.03, 0, 0, 0, 0.03, 0, 0, 0, 0.03, 0, -1.6132291e-09, -0.013532745)
+shape = SubResource("BoxShape3D_l8a0n")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=2045711882]
+transform = Transform3D(0.03, 0, 0, 0, -1.3113417e-09, 0.03, 0, -0.03, -1.3113417e-09, 0, -2.0754027e-09, -0.017409736)
+billboard = 1
+outline_modulate = Color(0, 0, 0, 0)
+text = "Press E to enter"
