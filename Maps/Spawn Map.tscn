@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dsuxo2e0yo6oq"]
+
+[ext_resource type="PackedScene" uid="uid://bb83lsnswcty5" path="res://Scenes/unity_2_skfb.tscn" id="1_6rcfs"]
+[ext_resource type="Script" uid="uid://dmq1q1iu5wxrm" path="res://Scripts/spawn_map.gd" id="1_ekl8q"]
+[ext_resource type="PackedScene" uid="uid://dm2utc3go03qf" path="res://Scenes/entity.tscn" id="3_2jvny"]
+[ext_resource type="PackedScene" uid="uid://cgjj2bmatef67" path="res://Scenes/player.tscn" id="4_70xpe"]
+[ext_resource type="PackedScene" uid="uid://8caq7oxpfvmj" path="res://Scenes/portaltotheunderground.tscn" id="5_ekl8q"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5bivb"]
+
+[sub_resource type="Sky" id="Sky_ci6au"]
+sky_material = SubResource("ProceduralSkyMaterial_5bivb")
+
+[sub_resource type="Environment" id="Environment_l8a0n"]
+background_mode = 2
+sky = SubResource("Sky_ci6au")
+ambient_light_source = 1
+sdfgi_enabled = true
+glow_normalized = true
+fog_enabled = true
+fog_light_color = Color(0.136, 0.1452, 0.16, 1)
+
+[node name="Spawn Map" type="Node3D" unique_id=910657908 groups=["Maps"]]
+script = ExtResource("1_ekl8q")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=427872222]
+environment = SubResource("Environment_l8a0n")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1699538247]
+transform = Transform3D(-0.4559886, -0.852669, 0.25500992, -0.74419785, 0.5224516, 0.41618988, -0.48810253, -9.787207e-10, -0.87278634, 13.4218235, 13.126184, -12.9503355)
+light_color = Color(0.41960785, 0, 0, 1)
+light_bake_mode = 1
+shadow_enabled = true
+directional_shadow_mode = 1
+
+[node name="Unity2Skfb" parent="." unique_id=414093861 instance=ExtResource("1_6rcfs")]
+
+[node name="Spawn" type="Node3D" parent="." unique_id=388205988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7289176, 4.611737, 3.0354662)
+
+[node name="Player" parent="." unique_id=368715648 groups=["Maps"] instance=ExtResource("4_70xpe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.7281, 2.7334924, 3.356408)
+
+[node name="Entity" parent="." unique_id=136106813 instance=ExtResource("3_2jvny")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.687729, 1.8299867, -11.399212)
+
+[node name="telepobabieh" parent="." unique_id=1878472751 instance=ExtResource("5_ekl8q")]
+transform = Transform3D(100, 0, 0, 0, -1.1920931e-05, -100, 0, 100, -1.1920931e-05, 11.648815, 0.8258791, -12.866935)
+destination = "New Map"
