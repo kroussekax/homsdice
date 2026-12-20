@@ -2,7 +2,17 @@
 
 [ext_resource type="PackedScene" uid="uid://bk4dyri3638v8" path="res://assets/models/finger.fbx" id="1_he3j1"]
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_he3j1"]
+radius = 0.001512967
+height = 0.0092703495
+
 [node name="finger" unique_id=1215234530 instance=ExtResource("1_he3j1")]
 
-[node name="Light" parent="." index="1" unique_id=407997185]
+[node name="Light" parent="." index="1" unique_id=750638599]
 visible = false
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="fps_hands" parent_id_path=PackedInt32Array(1723755815) index="0" unique_id=1905473352]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0.00033118436, 0.00014410238, 0.00017282751)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="fps_hands/StaticBody3D2" index="0" unique_id=1399385699]
+shape = SubResource("CapsuleShape3D_he3j1")

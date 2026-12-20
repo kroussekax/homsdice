@@ -13,7 +13,7 @@ uniform float fog_start : hint_range(0.0, 1.0) = 0.4;
 uniform float fog_end : hint_range(0.0, 1.0) = 0.9;
 
 void fragment() {
-    vec2 screen_size = 1.0 / SCREEN_PIXEL_SIZE;
+    vec2 screen_size = 1.0 / vec2(0.00073206, 0.00130208);
 
     // Pixelation
     vec2 pixel_uv = floor(SCREEN_UV * screen_size / pixel_size)

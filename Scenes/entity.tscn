@@ -4,6 +4,12 @@
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l8a0n"]
 
+[sub_resource type="BoxMesh" id="BoxMesh_l8a0n"]
+size = Vector3(0.26464844, 0.3881836, 0.9597168)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pk6kw"]
+albedo_color = Color(1, 0.050000012, 0.050000012, 1)
+
 [node name="Entity" type="RigidBody3D" unique_id=136106813]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1439877645]
@@ -11,3 +17,8 @@ mesh = SubResource("CapsuleMesh_l8a0n")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2045863092]
 shape = SubResource("CapsuleShape3D_l8a0n")
+
+[node name="eyes" type="MeshInstance3D" parent="." unique_id=2088366521]
+transform = Transform3D(0.595, 0, 0, 0, 0.595, 0, 0, 0, 0.595, 0.429522, 0.562, 0)
+mesh = SubResource("BoxMesh_l8a0n")
+surface_material_override/0 = SubResource("StandardMaterial3D_pk6kw")

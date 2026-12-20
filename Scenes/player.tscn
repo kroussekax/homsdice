@@ -11,7 +11,7 @@ albedo_color = Color(0.8526667, 0.74, 1, 1)
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_l8a0n"]
 material = SubResource("StandardMaterial3D_pk6kw")
 
-[node name="Player" type="CharacterBody3D" unique_id=368715648 node_paths=PackedStringArray("camera_node", "out_hand_node", "in_hand_node")]
+[node name="Player" type="CharacterBody3D" unique_id=368715648 node_paths=PackedStringArray("camera_node", "out_hand_node", "in_hand_node") groups=["Player"]]
 script = ExtResource("1_v0iea")
 camera_node = NodePath("Camera3D")
 out_hand_node = NodePath("Hands")

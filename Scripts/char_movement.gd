@@ -42,7 +42,8 @@ func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	camera_start_position = camera_node.position
 	in_hand_start_position = in_hand_node.position
-	pass
+
+	GameManager.player = self
 
 func _process(delta: float) -> void:
 	headbob_time += delta * velocity.length() * float(is_on_floor())
