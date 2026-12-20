@@ -2,22 +2,18 @@ extends Node
 
 var player: CharacterBody3D
 
-var maps: Array[Node3D]
+var maps: Dictionary = {
+	"Spawn Map": "res://Maps/Spawn Map.tscn",
+	"New Map": "res://Maps/New Map.tscn",
+}
 
 func change_level(level_name):
-	var new_level: PackedScene
+	var path: String = maps.get(level_name, "")
 
-	for node in maps:
-		if node.name == level_name:
-			new_level = load(node.get_path())
-			break
-
-	if new_level == null:
+	if path.is_empty():
 		return
 
-	get_tree().change_scene_to_file(new_level.get_path())
-
-	player.global_position = new_level.get_node("Spawn").global_position
+	get_tree().change_scene_to_file(path)
 
 func _ready() -> void:
 	pass

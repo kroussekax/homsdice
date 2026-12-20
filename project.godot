@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 GameManager="*uid://cahue7l4yh1mo"
 Camshader="*uid://cl0t0jt0ltdt5"
+Player="*uid://cgjj2bmatef67"
 
 [display]
 
